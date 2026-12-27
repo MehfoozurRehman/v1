@@ -73,5 +73,5 @@ node_modules/
 # dotenv environment variables file
 .gitignore
 
+.env*
 !.env.example
-config.bat
